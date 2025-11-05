@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">photoeditor</string>
+    <string name="add_image">add image</string>
+    <string name="save">Save</string>
+    <string name="filters">Filters</string>
+    <string name="adjust">Adjust</string>
+    <string name="crop">Crop</string>
+    <string name="todo">TODO</string>
+    <string name="effects">Effects</string>
+    <string name="text">Text</string>
+</resources>

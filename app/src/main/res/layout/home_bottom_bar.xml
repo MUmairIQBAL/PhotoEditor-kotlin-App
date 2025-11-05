@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black">
+
+    <ImageButton
+        android:id="@+id/filters_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@color/black"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_filter_icon"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_50sdp"
+
+        app:layout_constraintBottom_toTopOf="@+id/fliters_text"
+        app:layout_constraintEnd_toStartOf="@+id/adjust_icon"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent" />
+
+
+    <TextView
+        android:id="@+id/fliters_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/filters"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_12sdp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/adjust_text"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent" />
+
+
+    <ImageButton
+        android:id="@+id/adjust_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/adjust_text"
+        android:background="@color/black"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_adjust"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_50sdp"
+
+        app:layout_constraintBottom_toTopOf="@+id/adjust_text"
+        app:layout_constraintEnd_toStartOf="@+id/crop_icon"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/filters_icon" />
+
+    <TextView
+        android:id="@+id/adjust_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/adjust"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_12sdp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/crop_text"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/fliters_text" />
+
+
+    <ImageButton
+        android:id="@+id/crop_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@color/black"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_crop"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_50sdp"
+
+        app:layout_constraintBottom_toTopOf="@+id/crop_text"
+        app:layout_constraintEnd_toStartOf="@+id/effects_icon"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/adjust_icon" />
+
+
+    <TextView
+        android:id="@+id/crop_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/crop"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_12sdp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/effects_text"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/adjust_text" />
+
+    <ImageButton
+        android:id="@+id/effects_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@color/black"
+        android:contentDescription="@string/todo"
+        android:src="@drawable/ic_effects"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_50sdp"
+        app:layout_constraintBottom_toTopOf="@+id/effects_text"
+        app:layout_constraintEnd_toStartOf="@+id/texts_icon"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/crop_icon" />
+
+
+    <TextView
+        android:id="@+id/effects_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/effects"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_12sdp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/texts_text"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/crop_text" />
+
+    <ImageButton
+        android:id="@+id/texts_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@color/black"
+        android:contentDescription="@string/todo"
+        android:src="@drawable/ic_text"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_50sdp"
+        app:layout_constraintBottom_toTopOf="@+id/texts_text"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/effects_icon" />
+
+
+    <TextView
+        android:id="@+id/texts_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/text"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_12sdp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/effects_text" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
